@@ -8,7 +8,7 @@
 | Purpose / users | TBD | |
 | Application type | TBD | |
 | Project complexity (Small/Medium/Large) | TBD | |
-| Framework version | UADF v2.5 | |
+| Framework version | UADF v2.6 | |
 | Frontend / UI | TBD or N/A | |
 | Backend / services | TBD or N/A | |
 | Database / storage | TBD or N/A | |

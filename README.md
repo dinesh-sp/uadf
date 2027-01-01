@@ -1,4 +1,4 @@
-# Universal AI Development Framework (UADF) v2.5
+# Universal AI Development Framework (UADF) v2.6
 
 A reusable, technology-neutral workflow for human-directed AI-assisted application development. It covers planning, implementation, testing, review, and acceptance. **CI/CD and automated deployment are out of scope.**
 
@@ -16,6 +16,29 @@ A reusable, technology-neutral workflow for human-directed AI-assisted applicati
 5. Testing, validation, and refinement
 6. Independent review and quality assurance
 7. Final review and closure
+8. Persistent state and session recovery
+9. Workflow safeguards
+10. Engineering quality gates
+11. Documentation updates
+12. Validation and final report
+
+## Key Templates
+- `templates/task-brief-template.md` — Task definition (Phase 3)
+- `templates/implementation-prompt-template.md` — Beta→Gamma handoff (Phase 3.7)
+- `templates/implementation-report-template.md` — Gamma self-review (Phase 4.8)
+- `templates/validation-report-template.md` — Gamma validation (Phase 5.9)
+- `templates/review-report-template.md` — Beta independent review (Phase 6.8)
+- `templates/approval-request-template.md` — Alpha approval requests
+- `templates/gap-report-template.md` — Gap reporting
+- `templates/bug-report-template.md` — Bug decomposition
+- `templates/session-handoff-template.md` — Session recovery (Phase 8)
+- `templates/checkpoint-record-template.md` — Verified checkpoints (Safeguard 3)
+- `templates/project-registry-template.md` — Multi-project management (Phase 8)
+- `templates/ownership-map-template.md` — Concurrent session coordination (Safeguard 4)
+- `templates/migration-checklist-template.md` — Framework migration (Safeguard 12)
+- `templates/requirement-template.md` — Requirements
+- `templates/project-initialization-template.md` — Project setup
+- `templates/architecture-proposal-template.md` — Architecture proposals
 
 ## How to use
 1. Read `AGENTS.md` and `PROJECT-CONFIG.md`.

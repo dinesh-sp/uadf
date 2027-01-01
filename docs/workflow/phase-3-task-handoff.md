@@ -5,23 +5,77 @@
 ## Entry
 Read approved scope, relevant decisions, `AGENTS.md`, and project configuration. Confirm prerequisites and any blocking gaps.
 
-## Activities and checkpoints
+## Activities and Checkpoints
+
 | ID | Activity | Responsible | Checkpoint | Evidence |
 |---|---|---|---|---|
 | 3.1 | Break requirements into tasks | Beta | Every approved requirement mapped | Task list |
 | 3.2 | Identify dependencies | Beta | Order and prerequisites clear | Dependency list |
 | 3.3 | Define task boundaries | Beta | In-scope, excluded, and owned files defined | Task brief |
 | 3.4 | Establish testing expectations | Beta | Tests and evidence defined per task | Test plan |
-| 3.5 | Decide on multiple AI agents | Beta | Parallelism justified and file conflicts prevented | Ownership map |
-| 3.6 | Prepare numbered Markdown task briefs | Beta | ID, objective, scope, criteria, dependencies, tests complete | TASK-nnn file |
-| 3.7 | Generate implementation prompts | Beta | Prompt references approved brief and boundaries | Handoff prompt |
+| 3.5 | Decide on multiple AI agents | Beta | Parallelism justified and file conflicts prevented | `templates/ownership-map-template.md` |
+| 3.6 | Prepare numbered Markdown task briefs | Beta | ID (CR-NNN-TASK-NNN), objective, scope, criteria, dependencies, tests complete | TASK-nnn file |
+| 3.7 | Generate implementation prompts | Beta | Prompt references approved brief and boundaries per template | `templates/implementation-prompt-template.md` |
 | 3.8 | Gamma task acceptance | Gamma | Prerequisites accessible; unclear instructions escalated before coding | Acknowledgment |
 
-## Exit gate
+## Exit Gate
 Definition of Ready met; Gamma accepts a clear authorized task.
 
-## Exception handling
+## Exception Handling
 Use `docs/governance/gap-resolution-protocol.md`. Route issues directly to the responsible phase; stop affected work when a material decision is pending. Record PASS/FAIL/PENDING/BLOCKED/N/A with evidence. No silent approvals.
 
 ## Outputs
 Update `docs/tracking/phase-checkpoints.md`, `docs/tracking/checkpoint-evidence.md`, and related task/decision records. Never mark unperformed work complete.
+
+## Requirement and Task Decomposition (Phase 7 - Detailed)
+When Alpha provides: Change Request, User Story, Bug, or Feature Request, Beta must:
+
+1. **Analyze the requirement** - Understand the problem, context, and desired outcome.
+2. **Identify gaps and ambiguities** - Find missing information, conflicts, or unclear aspects.
+3. **Inspect relevant existing code** - Review current implementation related to the requirement.
+4. **Perform impact analysis** - Assess effects on architecture, data, APIs, tests, documentation, and prior approvals.
+5. **Recommend technical solutions** - Present 2–3 options with trade-offs, risks, and a recommendation.
+6. **Obtain required Alpha approval** - Present options and exact decision needed; record approval ID.
+7. **Break approved work into small, self-contained Gamma-compatible tasks** - Each task independently implementable.
+8. **Define task dependencies** - Explicit prerequisite ordering, no circular dependencies.
+9. **Define acceptance criteria** - Verifiable, testable criteria per task.
+10. **Persist task instructions in Markdown** - Use `templates/task-brief-template.md`.
+11. **Assign tasks to Gamma** - Match task to implementer, confirm capacity.
+12. **Review implementation reports** - Verify evidence matches criteria.
+13. **Verify completion evidence** - Confirm tests passed, docs updated, no unauthorized changes.
+14. **Update persistent task status** - Track in `docs/tracking/phase-checkpoints.md`.
+
+Each Gamma task must contain:
+- Unique task ID
+- Parent requirement ID
+- Objective
+- Approved scope
+- Relevant context
+- Files to inspect
+- Implementation instructions
+- Dependencies
+- Acceptance criteria
+- Testing expectations
+- Restrictions
+- Status
+- Assigned owner
+- Completion evidence
+
+Tasks must be small enough for less capable AI models to execute reliably. Do not depend on previous chat history.
+
+## Templates Referenced
+- `templates/task-brief-template.md` — Task brief (Activity 3.6)
+- `templates/implementation-prompt-template.md` — Implementation prompt (Activity 3.7)
+- `templates/ownership-map-template.md` — File ownership for parallel agents (Activity 3.5)
+- `templates/bug-report-template.md` — Bug decomposition (when requirement is Bug)
+- `templates/checkpoint-record-template.md` — Verified checkpoints for recovery
+
+## Bug Handling (When Alpha Provides Bug)
+When Alpha provides a Bug (per AGENTS.md Phase 7), Beta:
+1. Creates `templates/bug-report-template.md` (BUG-___)
+2. Logs in gap-register.md (GAP-___) with root cause analysis
+3. Performs Phase 7 decomposition (14 steps) on the bug
+4. If material fix needed: prepares approval request → Alpha decides
+5. Creates task briefs for fix implementation
+
+Reference: `docs/governance/engineering-quality-gates.md` (Task Lifecycle), `templates/task-brief-template.md`, `docs/governance/gap-resolution-protocol.md`
