@@ -37,6 +37,7 @@
 | 3 | 3.6 | Beta | Required | PENDING | TBD | TBD | Prepare numbered task briefs |
 | 3 | 3.7 | Beta | Required | PENDING | TBD | TBD | Generate implementation prompts |
 | 3 | 3.8 | Gamma | Required | PENDING | TBD | TBD | Gamma task acceptance |
+| 3 | 3.9 | Beta | Required | PENDING | TBD | TBD | Synchronize documentation with approved decisions |
 | 4 | 4.1 | Gamma | Required | PENDING | TBD | TBD | Follow approved task briefs |
 | 4 | 4.2 | Gamma | Conditional | PENDING | TBD | TBD | Apply TDD where appropriate |
 | 4 | 4.3 | Gamma | Required | PENDING | TBD | TBD | Implement functionality |

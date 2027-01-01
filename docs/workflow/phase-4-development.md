@@ -5,6 +5,8 @@
 ## Entry
 Read approved scope, relevant decisions, `AGENTS.md`, and project configuration. Confirm prerequisites and any blocking gaps. Phase 9 safeguards must be satisfied.
 
+**Prerequisite:** Phase 3 Documentation Synchronization Checkpoint (Activity 3.9) must be complete with evidence recorded.
+
 ## Activities and Checkpoints
 
 | ID | Activity | Responsible | Checkpoint | Evidence |
