@@ -17,9 +17,70 @@ Read approved scope, relevant decisions, `AGENTS.md`, and project configuration.
 | 3.6 | Prepare numbered Markdown task briefs | Beta | ID (CR-NNN-TASK-NNN), objective, scope, criteria, dependencies, tests complete | TASK-nnn file |
 | 3.7 | Generate implementation prompts | Beta | Prompt references approved brief and boundaries per template | `templates/implementation-prompt-template.md` |
 | 3.8 | Gamma task acceptance | Gamma | Prerequisites accessible; unclear instructions escalated before coding | Acknowledgment |
+| 3.9 | **Synchronize documentation with approved decisions** | Beta | All applicable project documentation synchronized with approved requirements, architecture, and decisions | Documentation sync report |
 
 ## Exit Gate
 Definition of Ready met; Gamma accepts a clear authorized task.
+
+## Documentation Synchronization Checkpoint (Mandatory)
+Before Gamma begins Phase 4, Beta must ensure all applicable project documentation is synchronized with approved requirements and technical decisions.
+
+### Required Documentation Review
+| # | Document | Status | Evidence / Justification |
+|---|---|---|---|
+| 1 | Project README | Updated / N/A |  |
+| 2 | Architecture documentation | Updated / N/A |  |
+| 3 | Technology stack | Updated / N/A |  |
+| 4 | Project configuration (`PROJECT-CONFIG.md`) | Updated / N/A |  |
+| 5 | Requirements and acceptance criteria | Synchronized / N/A |  |
+| 6 | Architecture Decision Records | Recorded / N/A |  |
+| 7 | API contracts | Updated / N/A |  |
+| 8 | Database design | Updated / N/A |  |
+| 9 | Task index and dependencies | Updated / N/A |  |
+| 10 | Session handoff and current state | Current / N/A |  |
+
+Mark non-applicable documents as **N/A** with a short justification.
+Use existing project-specific filenames and paths. Do not create unnecessary duplicate documents.
+
+### Documentation Rules (Per Phase 11 / `docs/standards/documentation-standards.md`)
+- Document only approved decisions
+- Distinguish planned from implemented behavior
+- Preserve existing documentation conventions
+- Keep references consistent
+- Avoid unnecessary duplication
+- Use progressive context loading
+- Update documentation when decisions change
+- Never invent unverified implementation details
+
+### Exit Gate — Documentation Checkpoint
+Phase 3 cannot be marked complete until:
+1. ✅ Applicable documentation is updated
+2. ✅ Approved architecture is recorded
+3. ✅ Requirements and acceptance criteria are synchronized
+4. ✅ Task briefs reference current documentation
+5. ✅ Dependencies and restrictions are documented
+6. ✅ Pending Alpha approvals are resolved or explicitly block affected tasks
+7. ✅ Documentation references are valid
+8. ✅ The Phase 3 checkpoint records evidence
+
+Mark non-applicable documents as N/A with a short justification.
+
+## Documentation Ownership
+
+### Beta (Accountable)
+- Accountable for documentation accuracy
+- Updates planning and architecture documentation
+- Ensures task briefs reference current documentation
+- Validates documentation readiness
+
+### Gamma (Follows)
+- Follows approved documentation
+- Reports inconsistencies
+- Updates implementation-related documentation when assigned
+- Does not independently change approved architecture
+
+### Alpha (Approves)
+- Approves material architectural, technical, and scope changes
 
 ## Exception Handling
 Use `docs/governance/gap-resolution-protocol.md`. Route issues directly to the responsible phase; stop affected work when a material decision is pending. Record PASS/FAIL/PENDING/BLOCKED/N/A with evidence. No silent approvals.

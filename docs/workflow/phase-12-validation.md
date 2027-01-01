@@ -19,10 +19,11 @@ Read approved scope, relevant decisions, `AGENTS.md`, and project configuration.
 | 12.6 | Check session recovery behavior | Beta | Phase 8 procedures documented and tested | Recovery test |
 | 12.7 | Check Git safety rules | Beta | Git governance enforced, no violations | Git audit |
 | 12.8 | Identify remaining gaps | Beta | Gap register reviewed, all resolved or escalated | Gap register |
-| 12.9 | Compile changed files list | Beta | Complete list with reasons | Change log |
-| 12.10 | Prepare final validation report | Beta | All validation items addressed | Validation report |
-| 12.11 | Obtain Alpha acceptance | Alpha | Explicit acceptance or rejection | Acceptance record |
-| 12.12 | Close task/framework update | Beta | Only accepted work completed | Closure record |
+| 12.9 | **Check Phase 3 Documentation Sync Checkpoint** | Beta | Phase 3.9 evidence recorded; docs synchronized pre-Phase 4 | Checkpoint record |
+| 12.10 | Compile changed files list | Beta | Complete list with reasons | Change log |
+| 12.11 | Prepare final validation report | Beta | All validation items addressed | Validation report |
+| 12.12 | Obtain Alpha acceptance | Alpha | Explicit acceptance or rejection | Acceptance record |
+| 12.13 | Close task/framework update | Beta | Only accepted work completed | Closure record |
 
 ## Exit Gate
 Alpha accepts the framework update; all validation checks PASSED or BLOCKED with authorized exceptions; final report delivered.
@@ -62,6 +63,7 @@ The final report MUST include:
 - [ ] Task lifecycle consistent (status transitions enforced)
 - [ ] Session recovery behavior (Phase 8 procedures work)
 - [ ] Git safety rules (governance enforced)
+- [ ] **Phase 3 Documentation Sync Checkpoint verified** (Activity 3.9 complete with evidence)
 - [ ] Remaining gaps identified (gap register reviewed)
 
 Do not claim validation was performed unless it was actually executed.

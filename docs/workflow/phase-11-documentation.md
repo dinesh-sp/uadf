@@ -64,5 +64,6 @@ Update `docs/tracking/phase-checkpoints.md`, `docs/tracking/checkpoint-evidence.
 - **Decisions:** Only relevant approvals/architecture decisions
 - **Tasks:** Only active task brief and dependencies
 - **Tracking:** Only current phase checkpoints and open gaps
+- **Documentation Sync Checkpoint:** Phase 3.9 evidence (pre-Phase 4 synchronization)
 
 Do not load every Markdown file by default.
