@@ -2,6 +2,8 @@
 
 **Lead:** Beta
 
+**Phase Type:** Cross-Cutting Support Phase (applied after any change affecting behavior, contracts, decisions — not strictly after Phase 7)
+
 ## Entry
 Read approved scope, relevant decisions, `AGENTS.md`, and project configuration. Confirm prerequisites and any blocking gaps. Quality gates (Phase 10) must be satisfied.
 

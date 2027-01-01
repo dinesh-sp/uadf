@@ -40,6 +40,38 @@ Record gap ID, observed facts, impact, current phase, owner, and next decision; 
 
 ---
 
+# UADF v2.6.1 FRAMEWORK REQUIREMENTS
+
+## Phase Classification
+
+UADF defines 13 phases (0–12) in two categories:
+
+### CORE DEVELOPMENT PHASES (0–7)
+Sequential lifecycle for each feature/change:
+- **Phase 0:** Project Initialization (once per application)
+- **Phase 1:** Requirement Clarification
+- **Phase 2:** Analysis and Architecture Design
+- **Phase 3:** Task Planning and Handoff
+- **Phase 4:** Development and Implementation
+- **Phase 5:** Validation and Refinement
+- **Phase 6:** Independent Review and Quality Assurance
+- **Phase 7:** Final Review and Closure
+
+### CROSS-CUTTING SUPPORT PHASES (8–12)
+**Not strictly sequential after Phase 7.** Applied at relevant points throughout the lifecycle:
+
+| Phase | Purpose | When Applied |
+|---|---|---|
+| 8 | Persistent State & Session Recovery | Session startup, resumption, interruption |
+| 9 | Workflow Safeguards | Before risky operations, task start, phase gates |
+| 10 | Engineering Quality Gates | During validation (Phase 5), review (Phase 6), closure (Phase 7) |
+| 11 | Documentation Management | After any change affecting behavior, contracts, decisions |
+| 12 | Validation & Reporting | At phase gates, milestone closure, framework updates |
+
+**Key Principle:** Phases 8–12 are invoked as needed, not as a linear sequence after Phase 7. A feature workflow may cycle through Phase 9 safeguards multiple times, apply Phase 10 quality gates during Phase 5/6, and update Phase 11 documentation after each change.
+
+---
+
 # UADF v2.6 FRAMEWORK REQUIREMENTS
 
 ## PHASE 1: DISCOVER AND UNDERSTAND
@@ -418,6 +450,7 @@ Implement or strengthen these 12 safeguards:
 - `templates/ownership-map-template.md` — Safeguard 4 (Concurrent Sessions)
 - `templates/migration-checklist-template.md` — Safeguard 12 (Migration Safety)
 - `templates/project-registry-template.md` — Safeguard 4 (Concurrent Sessions)
+- `templates/workflow-test-template.md` — End-to-end workflow test (Improvement 1)
 
 Rules:
 

@@ -1,5 +1,10 @@
 # UADF Workflow Overview
 
+## Phase Classification
+
+### CORE DEVELOPMENT PHASES (0–7)
+Sequential lifecycle for each feature/change request.
+
 | Phase | Purpose | Accountable Owner | Exit |
 |---|---|---|---|
 | 0 | Initialize project | Alpha + Beta | Approved foundation |
@@ -10,13 +15,25 @@
 | 5 | Validate and refine | Gamma | Test evidence, no unresolved blockers |
 | 6 | Independently review | Beta | Reviewed with blocking findings resolved |
 | 7 | Accept and close | Alpha + Beta | Alpha acceptance |
-| 8 | Persistent state and session recovery | Beta | Session state synchronized, ready to proceed |
-| 9 | Workflow safeguards | Beta | All 12 safeguards verified |
-| 10 | Engineering quality gates | Beta | All 12 quality gates PASSED with evidence |
-| 11 | Documentation updates | Beta | Documentation consistent, traceable, navigable |
-| 12 | Validation and final report | Beta + Alpha | Alpha acceptance, validation complete |
 
-Phase 0 normally runs once per application. Phase 0.5 standards and Phase 2.3 architecture decisions are reused until a material trigger requires reapproval. A feature usually starts at Phase 1. Phases 8–12 are framework-level phases applied during framework updates or major project milestones.
+### CROSS-CUTTING SUPPORT PHASES (8–12)
+**Not strictly sequential after Phase 7.** Invoked at relevant points throughout the lifecycle.
+
+| Phase | Purpose | Accountable Owner | Exit | When Applied |
+|---|---|---|---|---|
+| 8 | Persistent state and session recovery | Beta | Session state synchronized, ready to proceed | Session startup, resumption, interruption |
+| 9 | Workflow safeguards | Beta | All 12 safeguards verified | Before risky operations, task start, phase gates |
+| 10 | Engineering quality gates | Beta | All 12 quality gates PASSED with evidence | During validation (Phase 5), review (Phase 6), closure (Phase 7) |
+| 11 | Documentation updates | Beta | Documentation consistent, traceable, navigable | After any change affecting behavior, contracts, decisions |
+| 12 | Validation and final report | Beta + Alpha | Alpha acceptance, validation complete | At phase gates, milestone closure, framework updates |
+
+Phase 0 normally runs once per application. Phase 0.5 standards and Phase 2.3 architecture decisions are reused until a material trigger requires reapproval. A feature usually starts at Phase 1.
+
+**Key Principle:** Phases 8–12 are not a linear tail after Phase 7. They are cross-cutting concerns applied at relevant points:
+- Phase 9 safeguards run before each task start and at phase gates
+- Phase 10 quality gates execute during Phases 5, 6, and 7
+- Phase 11 documentation updates after every behavior-affecting change
+- Phase 12 validation at phase gates and milestone closure
 
 ## Failure Routes
 - Requirement gap → Phase 1; architecture gap → Phase 2; unclear task → Phase 3.

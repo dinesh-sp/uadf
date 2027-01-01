@@ -2,6 +2,8 @@
 
 **Lead:** Beta + Alpha
 
+**Phase Type:** Cross-Cutting Support Phase (applied at phase gates, milestone closure, framework updates — not strictly after Phase 7)
+
 ## Entry
 Read approved scope, relevant decisions, `AGENTS.md`, and project configuration. Confirm prerequisites and any blocking gaps. Documentation updates (Phase 11) must be complete.
 

@@ -2,6 +2,8 @@
 
 **Lead:** Beta
 
+**Phase Type:** Cross-Cutting Support Phase (applied at session startup, resumption, interruption — not strictly after Phase 7)
+
 ## Entry
 Read approved scope, relevant decisions, `AGENTS.md`, and project configuration. Confirm prerequisites and any blocking gaps.
 
@@ -15,6 +17,7 @@ Read approved scope, relevant decisions, `AGENTS.md`, and project configuration.
 | 8.4 | Validate AGENTS.md bootstrap | Beta | Entry point valid, references current | Validation log |
 | 8.5 | Record verified checkpoint | Beta | Checkpoint record complete per template | `templates/checkpoint-record-template.md` |
 | 8.6 | Resume from last verified checkpoint | Beta | Phase, task, approvals, gaps identified | Resume log |
+| 8.7 | **Session recovery verification** (see §Verification Procedure) | Beta | All verification checks PASS | Verification log |
 
 ## Exit Gate
 Session state fully synchronized; active phase, task, approvals, and blockers identified; ready to proceed from last verified checkpoint.
@@ -78,6 +81,41 @@ Do not ask Alpha to repeat previously recorded information.
 - Resume the explicitly active project (registry's Active Project ID)
 - Ask Alpha only when project selection cannot be determined safely
 - Project switch requires Alpha instruction → Beta updates registry
+
+## Session Recovery Verification Procedure
+
+**Purpose:** Validate that session recovery works correctly in practice. This procedure should be executed when testing the framework or after significant changes to Phase 8.
+
+### SESSION A (Setup)
+1. Initialize or select a test project
+2. Create an approved test requirement
+3. Generate Gamma task briefs
+4. Record the current phase and task
+5. Record approvals and dependencies
+6. Create a verified checkpoint per `templates/checkpoint-record-template.md`
+7. Update the session handoff document per `templates/session-handoff-template.md`
+
+### SESSION B (Recovery Test)
+1. Start a genuinely new AI session
+2. Read AGENTS.md
+3. Identify the active project via project registry
+4. Read persistent project state
+5. Identify the last verified checkpoint
+6. Identify pending tasks and approvals
+7. Identify the next authorized action
+8. Continue without requiring Alpha to repeat previously recorded information
+
+### Validation Checks (All Must PASS)
+| Check | Expected | Evidence |
+|---|---|---|
+| Project selection | Correct ACTIVE project identified | Registry Active Project ID matches |
+| Phase selection | Correct phase from checkpoint | Phase matches CHK-___ record |
+| Task selection | Correct active task from checkpoint | Task ID matches CHK-___ record |
+| Approval preservation | All approvals intact | human-approvals.md matches checkpoint |
+| Completed tasks | Not repeated | Task status = COMPLETED in checkpoint |
+| Incomplete tasks | Not marked completed | Task status ≠ COMPLETED in checkpoint |
+
+**If a new session cannot be launched for testing, record the test as NOT TESTED. Do not simulate successful session recovery.**
 
 ## Safeguards Applied (Phase 9)
 - **Safeguard 1:** AGENTS.md bootstrap validation

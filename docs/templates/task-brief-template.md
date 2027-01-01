@@ -15,12 +15,19 @@
 - **Backend engineering standards:** (if applicable)
 - **Frontend engineering standards:** (if applicable)
 
+## Small-Model Gamma Compatibility (Safeguard 7)
+- **Single objective:** (one clear goal)
+- **No external context needed:** (all info in this brief)
+- **Explicit instructions:** (step-by-step if complex)
+- **Files and dependencies listed:** (no guessing)
+
 ## Acceptance criteria
-- [ ]
-- [ ]
+- [ ] (measurable, verifiable)
+- [ ] (measurable, verifiable)
 
 ## Testing and evidence
-- **TDD applicable? Why?:**
+- **TDD applicability:** (Strongly Recommended / Conditional / Not Required — see Testing Standards)
+- **TDD reasoning:** (Why applicable or not)
 - **Unit / integration / E2E / regression checks:**
 - **Security checks:**
 - **Accessibility checks:**

@@ -27,6 +27,41 @@ Use `docs/governance/gap-resolution-protocol.md`. Route issues directly to the r
 ## Outputs
 Update `docs/tracking/phase-checkpoints.md`, `docs/tracking/checkpoint-evidence.md`, and related task/decision records. Never mark unperformed work complete.
 
+## Small-Model Gamma Validation (Improvement 3)
+
+**Purpose:** Ensure Gamma tasks are suitable for smaller AI models with limited context windows.
+
+### Beta Responsibilities for Gamma Task Design
+When breaking work into tasks, Beta must:
+
+1. **Break complex work into small tasks** — Each task independently implementable
+2. **Give each task one clear objective** — Single, focused goal
+3. **Define measurable acceptance criteria** — Verifiable, testable, unambiguous
+4. **Include relevant architecture constraints** — Only what Gamma needs for this task
+5. **Identify necessary files and dependencies** — Explicit list, no guessing
+6. **Avoid unnecessary project history** — No extraneous context
+7. **Provide explicit implementation instructions** — Step-by-step where needed
+8. **Define expected test evidence** — What tests, what commands, what output
+9. **Define completion and blocker reporting** — How Gamma signals done/blocked
+10. **Prevent unauthorized scope expansion** — Clear "Do not" boundaries
+
+### Validation (When Gamma Execution Available)
+Assign a small, low-risk task to Gamma. Evaluate:
+
+| Criterion | Assessment |
+|---|---|
+| Instruction clarity | Gamma understands without clarification |
+| Context sufficiency | All needed info in brief; no external lookups |
+| Task completion | Gamma delivers working implementation |
+| Code quality | Follows standards; passes lint/type checks |
+| Testing evidence | Actual test output recorded |
+| Scope compliance | No unauthorized changes |
+| Clarification requests | Minimal (0–1 expected) |
+| Unexpected decisions | None (architecture followed) |
+| Token usage | Measured if tooling available |
+
+**If Gamma execution is unavailable, mark the scenario NOT TESTED. Do not invent token measurements.**
+
 ## Requirement and Task Decomposition (Phase 7 - Detailed)
 When Alpha provides: Change Request, User Story, Bug, or Feature Request, Beta must:
 

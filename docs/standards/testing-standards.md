@@ -10,6 +10,38 @@ Select tools per project. For each task, Beta defines applicable unit, integrati
 - Beta distinguishes direct verification, evidence-based review, not verified, and failed.
 - Test coverage should follow risk and acceptance criteria, not an arbitrary universal percentage.
 
+## Test-Driven Development (TDD) Guidance (Improvement 5)
+
+TDD should be the preferred approach where it provides practical value.
+
+### STRONGLY RECOMMENDED
+- Business logic
+- Complex algorithms
+- Bug fixes with reproducible behavior
+- Critical calculations
+- High-risk behavior changes
+
+### CONDITIONAL
+- Backend API development
+- React component behavior
+- Integration workflows
+
+### GENERALLY NOT REQUIRED
+- UI styling
+- Documentation changes
+- Simple configuration changes
+- Exploratory prototypes
+
+### TDD Cycle (When Applied)
+**RED:** Write a failing test that defines the expected behavior.  
+**GREEN:** Implement the minimum code needed to pass the test.  
+**REFACTOR:** Improve implementation while keeping tests passing.
+
+### Exceptions
+TDD is not mandatory for every task. If TDD is unsuitable, Gamma should document the reason in the task brief and apply appropriate alternative testing. Beta must verify adequate testing and implementation correctness regardless of approach.
+
+Do not require unnecessary tests.
+
 ## Quality Gate Integration (Phase 10)
 
 ### Test Evidence Requirements

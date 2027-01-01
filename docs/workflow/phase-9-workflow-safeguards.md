@@ -2,6 +2,8 @@
 
 **Lead:** Beta
 
+**Phase Type:** Cross-Cutting Support Phase (applied before risky operations, task start, phase gates — not strictly after Phase 7)
+
 ## Entry
 Read approved scope, relevant decisions, `AGENTS.md`, and project configuration. Confirm prerequisites and any blocking gaps.
 
@@ -19,6 +21,7 @@ Read approved scope, relevant decisions, `AGENTS.md`, and project configuration.
 | 9.8 | Record acceptance evidence plan | Beta | Each criterion has test evidence mapped (Safeguard 10) | Evidence matrix |
 | 9.9 | Apply concurrent session protection | Beta | File ownership tracked per ownership map, no conflicts (Safeguard 4) | `templates/ownership-map-template.md` |
 | 9.10 | Document migration safety (if version change) | Beta | Migration path documented per checklist, Alpha approved (Safeguard 12) | `templates/migration-checklist-template.md` |
+| 9.11 | **Execute workflow safeguards verification** (Improvement 1) | Beta | All 12 safeguards verified for current operation | `templates/workflow-test-template.md` |
 
 ## Exit Gate
 All 12 safeguards verified; no safeguard violations; ready to proceed with implementation.
@@ -44,12 +47,20 @@ Update `docs/tracking/phase-checkpoints.md`, `docs/tracking/checkpoint-evidence.
 11. **Repository State Validation** - Clean state, no unauthorized changes
 12. **Workflow Versioning and Migration Safety** - Safe version upgrades
 
+## When Safeguards Are Applied (Cross-Cutting)
+- **Before each task start:** Safeguards 5, 7, 8, 10
+- **Before risky operations:** Safeguards 4, 6, 11
+- **At phase gates:** All applicable safeguards
+- **Before framework migration:** Safeguard 12
+- **On session startup:** Safeguards 1, 2, 3
+
 ## Templates Referenced
 - `templates/ownership-map-template.md` — File ownership tracking (Safeguard 4)
 - `templates/migration-checklist-template.md` — Framework migration (Safeguard 12)
 - `templates/checkpoint-record-template.md` — Verified checkpoints (Safeguard 3)
 - `templates/session-handoff-template.md` — Session handoff (Safeguard 3)
 - `templates/project-registry-template.md` — Project registry (Safeguard 4)
+- `templates/workflow-test-template.md` — End-to-end workflow test (Improvement 1)
 
 ## Rules (Non-Negotiable)
 - Never assume undocumented approvals.

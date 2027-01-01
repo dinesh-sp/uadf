@@ -2,6 +2,8 @@
 
 **Lead:** Beta
 
+**Phase Type:** Cross-Cutting Support Phase (applied during validation (Phase 5), review (Phase 6), closure (Phase 7) — not strictly after Phase 7)
+
 ## Entry
 Read approved scope, relevant decisions, `AGENTS.md`, and project configuration. Confirm prerequisites and any blocking gaps. Phase 9 safeguards must be satisfied.
 
@@ -42,6 +44,9 @@ See `docs/governance/engineering-quality-gates.md` for detailed verification pro
 - `templates/checkpoint-record-template.md` — Verified checkpoints
 - `templates/validation-report-template.md` — Input from Phase 5
 - `templates/implementation-report-template.md` — Input from Phase 4
+
+## TDD Guidance Reference
+See `docs/standards/testing-standards.md` for TDD applicability (Strongly Recommended / Conditional / Not Required) and cycle (RED → GREEN → REFACTOR).
 
 ## Task Lifecycle (Enforced)
 | Status | Transition Requirement |
