@@ -5,7 +5,8 @@
 ## Entry
 Read approved scope, relevant decisions, `AGENTS.md`, and project configuration. Confirm prerequisites and any blocking gaps.
 
-## Activities and checkpoints
+## Activities and Checkpoints
+
 | ID | Activity | Responsible | Checkpoint | Evidence |
 |---|---|---|---|---|
 | 2.1 | Analyze requirements | Beta | Constraints and dependencies identified | Analysis notes |
@@ -17,11 +18,46 @@ Read approved scope, relevant decisions, `AGENTS.md`, and project configuration.
 | 2.7 | Establish performance considerations | Beta | Relevant expectations and bottlenecks noted | Performance notes |
 | 2.8 | Document technical decisions | Beta | Rationale, alternatives, approvals recorded | Decision records |
 
-## Exit gate
+## Exit Gate
 Architecture supports approved requirements and Alpha-approved major decisions.
 
-## Exception handling
+## Exception Handling
 Use `docs/governance/gap-resolution-protocol.md`. Route issues directly to the responsible phase; stop affected work when a material decision is pending. Record PASS/FAIL/PENDING/BLOCKED/N/A with evidence. No silent approvals.
 
 ## Outputs
 Update `docs/tracking/phase-checkpoints.md`, `docs/tracking/checkpoint-evidence.md`, and related task/decision records. Never mark unperformed work complete.
+
+## Architecture and Industry Standards (Phase 3)
+Beta must follow current, established industry engineering practices appropriate to the project.
+
+Architecture must be selected based on suitability, not popularity or novelty.
+
+Evaluate approaches when relevant:
+- Clean Architecture
+- Modular Monolith
+- Microservices
+- Layered Architecture
+- Hexagonal Architecture
+- Vertical Slice Architecture
+- Event-Driven Architecture
+
+Consider:
+- Project requirements
+- Existing architecture
+- Maintainability
+- Scalability
+- Performance
+- Security
+- Complexity
+- Team capabilities
+- Deployment requirements
+- Operational cost
+- Long-term maintenance
+
+Prefer the simplest suitable architecture.
+
+Do not introduce unnecessary abstraction, microservices, or enterprise-level complexity.
+
+Preserve existing conventions unless a justified change is approved.
+
+Reference: `docs/standards/architecture-standards.md`

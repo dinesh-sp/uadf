@@ -17,3 +17,12 @@ Allowed statuses: PASS, FAIL, BLOCKED, N/A (with reason). Unrun tests must not b
 - **Alternative verification (if any):**
 - **Risks needing Alpha approval:**
 - **Handoff to Beta:**
+
+## Quality Gate Readiness (Phase 10)
+- [ ] All test evidence recorded with commands and output
+- [ ] BLOCKED tests have documented reasons and alternatives
+- [ ] Security checks completed per brief
+- [ ] Accessibility checks completed per brief
+- [ ] Regression tests cover modified behavior
+- [ ] Implementation report complete with quality gate evidence
+- [ ] Ready for Beta independent review
